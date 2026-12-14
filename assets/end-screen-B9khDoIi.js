@@ -1,0 +1,1 @@
+const s={screenout:"この調査への参加はここで終了しました。",withdrawn:"この調査への参加はここで終了しました。"},o="調査は終了しました",t="調査が完了しました",E="ありがとうございました。回答は記録されました。";function T(n){return n?.content??`<p><strong>${t}</strong></p><div>${E}</div>`}export{t as D,s as E,o as a,E as b,T as e};
