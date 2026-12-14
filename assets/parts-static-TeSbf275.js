@@ -188,7 +188,10 @@ const r=`/* Application controls only. Researcher-authored content keeps its own
 .sp-choice:has(input:checked) { border-color: var(--sp-accent); background: var(--sp-accent-soft); }\r
 .sp-choice:has(input:disabled) { cursor: default; opacity: 0.75; }\r
 .sp-choice input { flex: none; width: 1.2rem; height: 1.2rem; margin: 0; accent-color: var(--sp-accent); }\r
-.sp-choice span { white-space: pre-wrap; overflow-wrap: anywhere; }\r
+.sp-choice > span { overflow-wrap: anywhere; min-width: 0; }
+.sp-choice > span:not(.survey-html) { white-space: pre-wrap; }
+.sp-choice > .survey-html > :first-child { margin-top: 0; }
+.sp-choice > .survey-html > :last-child { margin-bottom: 0; }\r
 .sp-choice--exclusive { border-style: dashed; }\r
 \r
 .sp-input, :where(.survey-script-ui input:not([type]), .survey-script-ui input:is([type="text"],[type="number"],[type="email"],[type="url"],[type="password"]), .survey-script-ui textarea, .survey-script-ui select) {\r
