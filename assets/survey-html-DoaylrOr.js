@@ -4,4 +4,4 @@ function se(t){if(t==="true"||t==="false")return"boolean";const e=t.trim();retur
 `})):(n.tagName==="td"||n.tagName==="th")&&s.push({separator:"	"});for(let i=n.childNodes.length-1;i>=0;i--)s.push({node:n.childNodes[i]})}}return a.join("").replace(/[ \t]+\n/g,`
 `).replace(/\n{3,}/g,`
 
-`).trim()}export{k as S,b as a,Q as b,S as c,E as d,c as e,ce as f,se as g,ne as h,L as i,oe as j,ie as k,y as l,X as m,le as n,J as o,me as p,Z as q,ae as r,ue as s,re as u};
+`).trim()}export{k as S,b as a,Q as b,S as c,E as d,c as e,ce as f,y as g,X as h,L as i,le as j,J as k,Z as l,se as m,ne as n,oe as o,me as p,ie as q,ae as r,ue as s,re as u};

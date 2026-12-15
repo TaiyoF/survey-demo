@@ -1,4 +1,4 @@
-import{u as ne,r as re,p as oe}from"./parts-static-CpFlfqbq.js";import{b as _,f as J}from"./survey-html-Br_7qTYd.js";import{C as se,h as ae}from"./SurveyText-Bdty9lRj.js";import{n as de}from"./item-script-CdqjVkav.js";import{a as le}from"./main-CfnmfUL0.js";const ce=String.raw`
+import{u as ne,r as re,p as oe}from"./parts-static-CpFlfqbq.js";import{b as _,f as J}from"./survey-html-DoaylrOr.js";import{C as se,h as ae}from"./SurveyText-Do0iIAdi.js";import{n as de}from"./item-script-CdqjVkav.js";import{a as le}from"./main-DT3MNlqU.js";const ce=String.raw`
   let viewport=null,fixedFrame=0;
   const fixedNodes=new Map(),fixedDirty=new Set([document.body]);
   const fixedOptions={subtree:true,childList:true,attributes:true,attributeFilter:['style','class','hidden']};
