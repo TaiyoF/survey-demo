@@ -178,7 +178,8 @@ const r=`/* Application controls only. Researcher-authored content keeps its own
 \r
 .sp-choices { display: grid; gap: 0.5rem; }\r
 .sp-choices--horizontal { display: flex; flex-wrap: wrap; gap: 0.5rem; }\r
-.sp-choices--horizontal .sp-choice { flex: 1 1 auto; min-width: max-content; }\r
+.sp-choices--horizontal .sp-choice { flex: 1 1 auto; min-width: 0; max-width: 100%; align-items: flex-start; }\r
+.sp-choices--horizontal .sp-choice input { font: inherit; margin-top: calc((1lh - 1.2rem) / 2); }\r
 .sp-choice {\r
   display: flex; align-items: center; gap: 0.75rem;\r
   min-height: var(--ui-answer-height); padding: var(--ui-option-py) var(--ui-option-px); line-height: var(--ui-leading-text);\r
